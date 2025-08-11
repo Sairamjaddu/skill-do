@@ -1,0 +1,292 @@
+import heroTesting from "@/assets/hero-software-testing.jpg";
+import heroDevOps from "@/assets/hero-devops.jpg";
+import heroFlutter from "@/assets/hero-flutter.jpg";
+import heroPython from "@/assets/hero-python.jpg";
+import heroCyber from "@/assets/hero-cyber.jpg";
+import heroJava from "@/assets/hero-java-fullstack.jpg";
+import heroDMAI from "@/assets/hero-digital-marketing-ai.jpg";
+import certPreview from "@/assets/certificate-preview.jpg";
+
+export type Course = {
+  slug: string;
+  title: string;
+  heroImage: string;
+  tagline: string;
+  statsLine: string;
+  certifications: string;
+  modules: string[];
+  projects: string[];
+  toolsCount: number;
+  duration?: string;
+  timings?: string;
+  faq: { q: string; a: string }[];
+};
+
+export const courses: Course[] = [
+  {
+    slug: "software-testing",
+    title: "Software Testing",
+    heroImage: heroTesting,
+    tagline: "8+ Certifications | 10 Modules | 6 Tools | 4 Live Projects",
+    statsLine: "8+ Certs • 10 Modules • 6 Tools • 4 Projects",
+    certifications: "8+ Certifications",
+    modules: [
+      "Introduction to Software Testing",
+      "Manual Testing Fundamentals",
+      "Automation Testing with Selenium",
+      "Test Case Design & Execution",
+      "API Testing with Postman",
+      "Bug Tracking & Reporting with JIRA",
+      "Performance Testing Basics",
+      "Agile Testing Methodologies",
+      "Continuous Testing in CI/CD",
+      "Mobile App Testing",
+    ],
+    projects: [
+      "End-to-end web app testing",
+      "Automation test scripts in Selenium",
+      "REST API validation with Postman",
+      "JIRA defect tracking workflow",
+    ],
+    toolsCount: 6,
+    duration: "12 weeks",
+    timings: "Weekday/Weekend",
+    faq: [
+      { q: "What is the Software Testing course at Skills.do?", a: "A hands-on program covering manual, automation, and API testing with live projects." },
+      { q: "Do I get certifications?", a: "Yes, 8+ industry-recognized certifications are guided as part of the course." },
+      { q: "Are there live projects?", a: "You will work on 4 real-world testing projects." },
+      { q: "Is placement support available?", a: "Yes, dedicated placement assistance with interview prep and referrals." },
+      { q: "What are the class timings?", a: "Flexible Weekday and Weekend batches." },
+    ],
+  },
+  {
+    slug: "devops",
+    title: "DevOps Certification Course",
+    heroImage: heroDevOps,
+    tagline: "10+ Certifications | 12 Modules | 8 Tools | 5 Live Projects",
+    statsLine: "10+ Certs • 12 Modules • 8 Tools • 5 Projects",
+    certifications: "10+ Certifications",
+    modules: [
+      "Linux Fundamentals & Shell Scripting",
+      "Git & GitHub Version Control",
+      "CI/CD Pipelines with Jenkins",
+      "Docker Containerization",
+      "Kubernetes Orchestration Basics",
+      "Infrastructure as Code with Terraform",
+      "Monitoring & Logging (Prometheus, Grafana)",
+      "Cloud Deployment Workflows (AWS/Azure)",
+      "Configuration Management with Ansible",
+      "Security in DevOps",
+      "GitOps Principles",
+      "Advanced CI/CD Automation",
+    ],
+    projects: [
+      "Docker app containerization",
+      "Jenkins CI/CD setup",
+      "Kubernetes cluster deployment",
+      "Terraform cloud provisioning",
+      "GitOps deployment pipeline",
+    ],
+    toolsCount: 8,
+    duration: "16 weeks",
+    timings: "Weekday/Weekend",
+    faq: [
+      { q: "What does the DevOps course at Skills.do cover?", a: "From Linux to Kubernetes, Terraform, and CI/CD with hands-on projects." },
+      { q: "Is cloud included?", a: "Yes, AWS/Azure workflows are included." },
+      { q: "Are there placement opportunities?", a: "Yes, our team supports interview prep and connects with hiring partners." },
+      { q: "Do I need coding experience?", a: "Basic scripting helps, but we start from fundamentals." },
+      { q: "What tools will I learn?", a: "Docker, Jenkins, Kubernetes, Terraform, Ansible and more." },
+    ],
+  },
+  {
+    slug: "flutter",
+    title: "Flutter Bootcamp",
+    heroImage: heroFlutter,
+    tagline: "6+ Certifications | 9 Modules | 5 Tools | 4 Live Projects",
+    statsLine: "6+ Certs • 9 Modules • 5 Tools • 4 Projects",
+    certifications: "6+ Certifications",
+    modules: [
+      "Dart Programming Fundamentals",
+      "Flutter Widgets Deep Dive",
+      "Navigation & State Management (Provider, Riverpod)",
+      "API Integration in Flutter",
+      "Database Integration (SQLite, Firebase)",
+      "UI/UX Design for Mobile Apps",
+      "Animations & Transitions",
+      "App Deployment (Android/iOS)",
+      "Advanced Flutter Packages",
+    ],
+    projects: [
+      "To-do app with local storage",
+      "Weather app with API integration",
+      "E-commerce mobile app prototype",
+      "Firebase-authenticated chat app",
+    ],
+    toolsCount: 5,
+    duration: "12 weeks",
+    timings: "Weekday/Weekend",
+    faq: [
+      { q: "Is Flutter Bootcamp beginner-friendly?", a: "Yes, it starts from Dart basics and ramps up to deployments." },
+      { q: "Do we cover state management?", a: "Provider and Riverpod patterns are covered with projects." },
+      { q: "Are iOS and Android both supported?", a: "Yes, you will learn to publish to both stores." },
+      { q: "Will there be a portfolio?", a: "You build 4 projects to showcase." },
+      { q: "Does Skills.do provide certification?", a: "Yes, plus guidance for external certificates." },
+    ],
+  },
+  {
+    slug: "python-developer",
+    title: "Python Developer",
+    heroImage: heroPython,
+    tagline: "9+ Certifications | 11 Modules | 7 Tools | 4 Live Projects",
+    statsLine: "9+ Certs • 11 Modules • 7 Tools • 4 Projects",
+    certifications: "9+ Certifications",
+    modules: [
+      "Python Basics & Data Structures",
+      "Functions, Modules, and OOP in Python",
+      "Working with Files & Data Processing",
+      "Database Integration (MySQL, PostgreSQL)",
+      "Web Development with Django",
+      "REST API Development with Flask",
+      "Data Analysis with Pandas & NumPy",
+      "Introduction to AI/ML with Scikit-learn",
+      "Web Scraping with BeautifulSoup/Scrapy",
+      "Testing with PyTest & Unittest",
+      "Deployment on Cloud Platforms",
+    ],
+    projects: [
+      "Django-based blog site",
+      "REST API for e-commerce",
+      "Data analysis dashboard",
+      "Web scraping automation script",
+    ],
+    toolsCount: 7,
+    duration: "16 weeks",
+    timings: "Weekday/Weekend",
+    faq: [
+      { q: "What will I learn in Python Developer at Skills.do?", a: "Backend, APIs, data analysis, and deployment using Python." },
+      { q: "Do we cover Django and Flask?", a: "Yes, both frameworks are included." },
+      { q: "Are there data modules?", a: "Yes, Pandas & NumPy with a project." },
+      { q: "Is cloud deployment covered?", a: "Yes, you will deploy your apps to cloud platforms." },
+      { q: "Any prerequisites?", a: "None. Basic programming helps." },
+    ],
+  },
+  {
+    slug: "cyber-security",
+    title: "Master Cyber Security Engineering",
+    heroImage: heroCyber,
+    tagline: "12+ Certifications | 14 Modules | 8 Tools | 5 Live Projects",
+    statsLine: "12+ Certs • 14 Modules • 8 Tools • 5 Projects",
+    certifications: "12+ Certifications",
+    modules: [
+      "Cyber Security Fundamentals",
+      "Networking & Protocols Security",
+      "Ethical Hacking Techniques",
+      "Penetration Testing Methodologies",
+      "Vulnerability Assessment Tools",
+      "Web Application Security",
+      "Cloud Security & Compliance",
+      "Security in DevOps (DevSecOps)",
+      "Digital Forensics Basics",
+      "Malware Analysis",
+      "Security Incident Response Planning",
+      "Identity & Access Management (IAM)",
+      "Firewall & IDS/IPS Configurations",
+      "Cryptography",
+    ],
+    projects: [
+      "Web app penetration testing report",
+      "Security audit of cloud infrastructure",
+      "Ethical hacking lab simulations",
+      "Incident response plan execution",
+      "Vulnerability scanning with OWASP tools",
+    ],
+    toolsCount: 8,
+    duration: "20 weeks",
+    timings: "Weekday/Weekend",
+    faq: [
+      { q: "What is covered in Cyber Security at Skills.do?", a: "Offensive and defensive security, cloud, DevSecOps, and more." },
+      { q: "Is this hands-on?", a: "Yes, 5 live projects and labs." },
+      { q: "Do you help with certifications?", a: "We guide you across 12+ certifications." },
+      { q: "What careers can I pursue?", a: "Pentester, SOC Analyst, Security Engineer, and more." },
+      { q: "Are tools included?", a: "Yes, OWASP tools and industry suites." },
+    ],
+  },
+  {
+    slug: "java-full-stack",
+    title: "Java Full Stack Developer",
+    heroImage: heroJava,
+    tagline: "10+ Certifications | 12 Modules | 7 Tools | 5 Live Projects",
+    statsLine: "10+ Certs • 12 Modules • 7 Tools • 5 Projects",
+    certifications: "10+ Certifications",
+    modules: [
+      "Core Java Programming",
+      "Object-Oriented Concepts",
+      "JDBC & Database Connectivity",
+      "Spring Boot Framework",
+      "REST API Development",
+      "HTML, CSS, JavaScript Essentials",
+      "Frontend with React or Angular",
+      "Authentication & Authorization",
+      "Microservices Architecture",
+      "Testing Java Applications (JUnit)",
+      "Dockerizing Java Applications",
+      "Deployment on Cloud",
+    ],
+    projects: [
+      "Full-stack e-commerce app",
+      "Employee management system",
+      "REST API with JWT authentication",
+      "Dockerized microservices project",
+      "Java + React web application",
+    ],
+    toolsCount: 7,
+    duration: "20 weeks",
+    timings: "Weekday/Weekend",
+    faq: [
+      { q: "What is Java Full Stack at Skills.do?", a: "End-to-end Java, Spring Boot, and frontend with React/Angular." },
+      { q: "Are microservices included?", a: "Yes, with Docker and deployment." },
+      { q: "Do I need prior Java?", a: "No, we start from core Java." },
+      { q: "Is there placement help?", a: "Yes, resume builds and mock interviews." },
+      { q: "Do you cover testing?", a: "Yes, with JUnit and integration tests." },
+    ],
+  },
+  {
+    slug: "digital-marketing-ai",
+    title: "Digital Marketing with AI",
+    heroImage: heroDMAI,
+    tagline: "8+ Certifications | 10 Modules | 6 Tools | 4 Live Projects",
+    statsLine: "8+ Certs • 10 Modules • 6 Tools • 4 Projects",
+    certifications: "8+ Certifications",
+    modules: [
+      "SEO & SEM Fundamentals",
+      "Keyword Research & Content Planning",
+      "Social Media Marketing Strategies",
+      "AI-Powered Content Creation Tools",
+      "Email Marketing Automation",
+      "Google Ads & Meta Ads Campaigns",
+      "Analytics & Conversion Tracking",
+      "Influencer & Affiliate Marketing",
+      "Copywriting for Ads & Landing Pages",
+      "Marketing Funnel Optimization",
+    ],
+    projects: [
+      "SEO audit for a live website",
+      "Paid ad campaign setup",
+      "AI-generated blog content",
+      "Email drip campaign automation",
+    ],
+    toolsCount: 6,
+    duration: "10 weeks",
+    timings: "Weekday/Weekend",
+    faq: [
+      { q: "What is Digital Marketing with AI at Skills.do?", a: "A practical program blending classic marketing with AI tools." },
+      { q: "Do you cover paid ads?", a: "Yes, Google Ads and Meta Ads." },
+      { q: "Will I work on live projects?", a: "Yes, 4 projects including audits and campaigns." },
+      { q: "Is SEO included?", a: "From fundamentals to advanced techniques." },
+      { q: "Any certifications?", a: "8+ guided certifications are covered." },
+    ],
+  },
+];
+
+export const courseMap = Object.fromEntries(courses.map((c) => [c.slug, c])) as Record<string, Course>;
+export const certificatePreview = certPreview;
